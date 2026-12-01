@@ -1,0 +1,15 @@
+### IntelliJ ###
+.idea/
+
+### Kotlin ###
+.kotlin/
+
+### Gradle ###
+.gradle/
+build/
+
+### Advent of Code ###
+src/**/*.txt
+
+### Other ###
+*.log
